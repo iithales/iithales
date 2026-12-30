@@ -135,9 +135,9 @@ I'm **Thales (`iithales`)**, a full-stack and systems engineer focused on engine
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-season-animate.svg" />
-    <img src="profile-3d-contrib/profile-season-animate.svg" alt="3d contrib" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iithales/iithales/main/profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iithales/iithales/main/profile-3d-contrib/profile-season-animate.svg" />
+    <img src="https://raw.githubusercontent.com/iithales/iithales/main/profile-3d-contrib/profile-season-animate.svg" alt="3d contrib" width="100%" />
   </picture>
 </div>
 
