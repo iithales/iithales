@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rescale the 5-axis radar chart in github-profile-3d-contrib SVGs from 1..10K to 1..100."""
+"""Rescale the 5-axis radar chart in github-profile-3d-contrib SVGs from 1..10K to 1..30."""
 
 import glob
 import math
@@ -8,23 +8,24 @@ import sys
 
 RING_LABELS = [
     ("-31.2", "1"),
-    ("-62.4", "3"),
-    ("-93.6", "10"),
-    ("-124.8", "30"),
-    ("-156", "100"),
+    ("-62.4", "2"),
+    ("-93.6", "5"),
+    ("-124.8", "12"),
+    ("-156", "30"),
 ]
 
 AXES = ["Commit", "Issue", "PullReq", "Review", "Repo"]
 BASE_RADIUS = 31.2
 MAX_RADIUS = 156.0
 ZERO_RADIUS = 24.96
+MAX_VALUE = 30.0
 
 
 def value_to_radius(val: float) -> float:
     if val <= 0:
         return ZERO_RADIUS
-    clamped = min(math.log10(val), 2.0)  # log10(1)=0 .. log10(100)=2
-    return BASE_RADIUS + (clamped / 2.0) * (MAX_RADIUS - BASE_RADIUS)
+    clamped = min(math.log(val) / math.log(MAX_VALUE), 1.0)
+    return BASE_RADIUS + clamped * (MAX_RADIUS - BASE_RADIUS)
 
 
 def format_points(radii: list[float]) -> str:
@@ -94,7 +95,7 @@ def main() -> int:
         if updated != original:
             with open(path, "w", encoding="utf-8") as f:
                 f.write(updated)
-            print(f"Rescaled radar to 100-max: {path}")
+            print(f"Rescaled radar to 30-max: {path}")
     return 0
 
 
