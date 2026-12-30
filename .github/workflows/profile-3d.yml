@@ -17,6 +17,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Rescale radar chart to 100 max
+        run: python3 .github/scripts/rescale_3d_radar.py
       - run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
