@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rescale the 5-axis radar chart in github-profile-3d-contrib SVGs from 1..10K to 1..30."""
+"""Rescale the 5-axis radar chart in github-profile-3d-contrib SVGs from 1..10K to 1..500."""
 
 import glob
 import math
@@ -8,17 +8,17 @@ import sys
 
 RING_LABELS = [
     ("-31.2", "1"),
-    ("-62.4", "2"),
-    ("-93.6", "5"),
-    ("-124.8", "12"),
-    ("-156", "30"),
+    ("-62.4", "5"),
+    ("-93.6", "20"),
+    ("-124.8", "100"),
+    ("-156", "500"),
 ]
 
 AXES = ["Commit", "Issue", "PullReq", "Review", "Repo"]
 BASE_RADIUS = 31.2
 MAX_RADIUS = 156.0
 ZERO_RADIUS = 24.96
-MAX_VALUE = 30.0
+MAX_VALUE = 500.0
 
 
 def value_to_radius(val: float) -> float:
@@ -41,7 +41,7 @@ def format_points(radii: list[float]) -> str:
 
 
 def rescale_svg(content: str) -> str:
-    # 1. Update ring labels (1, 10, 100, 1K, 10K -> 1, 3, 10, 30, 100)
+    # 1. Update ring labels (1, 10, 100, 1K, 10K -> 1, 5, 20, 100, 500)
     for y_pos, label in RING_LABELS:
         pattern = rf'(<text[^>]*\by="{re.escape(y_pos)}"[^>]*class="fill-weak">)[^<]+(</text>)'
         content = re.sub(pattern, rf"\g<1>{label}\g<2>", content)
@@ -95,7 +95,7 @@ def main() -> int:
         if updated != original:
             with open(path, "w", encoding="utf-8") as f:
                 f.write(updated)
-            print(f"Rescaled radar to 30-max: {path}")
+            print(f"Rescaled radar to 500-max: {path}")
     return 0
 
 
