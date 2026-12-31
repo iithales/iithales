@@ -39,7 +39,7 @@
 
 我是 **Thales（`iithales`）**，一名注重工程深度与跨领域实践的全栈 / 系统开发者。我的技术路线覆盖 **Rust 系统编程与高性能传输**、**TypeScript / Vue / React / Svelte 前端工程化**、**Tauri / Electron 跨平台桌面端**、**端侧语音 AI**，以及 **Linux 桌面自动化与 Android 底层定制**。
 
-- 🔭 **当前深耕**：端侧 AI 与跨端语音应用（[EchoChat](https://github.com/iithales/echochat) / **小芽 · Kids Voice AI**）、Rust 系统工具与硬件级桌面控制（[linux-packager](https://github.com/iithales/linux-packager) / [MonoSwitch](https://github.com/iithales/monoswitch)）、自托管与局域网实时传输协作（**Linkora** / **HyperLAN**），以及前端多构建器工程化与 Linux / Android 系统级定制
+- 🔭 **当前深耕**：端侧 AI 与跨端语音应用（[EchoChat](https://github.com/iithales/echochat) / **小芽 · Kids Voice AI**）、Rust 系统工具与硬件级桌面控制（[linship](https://github.com/iithales/linship) / [MonoSwitch](https://github.com/iithales/monoswitch)）、自托管与局域网实时传输协作（**Linkora** / **HyperLAN**），以及前端多构建器工程化与 Linux / Android 系统级定制
 - 🌱 **核心技术栈**：**Rust** · **TypeScript** · **Vue 3 / React / Svelte 5** · **Tauri / Electron** · **Python** · **Shell** · **C / C++**
 - 🚀 **关注与探索方向**：端侧实时语音 AI 管线（VAD / 流式 ASR / 本地 LLM / GGML TTS 调度优化）、高性能网络传输（可靠 UDP / 拥塞控制 / gRPC / 自研纠删码 / Noise 加密）、前端多构建器体系（Vite / Rollup / Webpack）、跨平台 `musl` 交叉编译、DDC/CI 硬件控制、Linux 桌面工作流自动化与 Android KernelSU
 - 📫 **联系与交流**：[Telegram (@iithales)](https://t.me/iithales) ｜ [elarion96@gmail.com](mailto:elarion96@gmail.com) ｜ 博客（正在制作中 🚧）
@@ -53,8 +53,8 @@
   <a href="https://github.com/iithales/vite-build-packages">
     <img src="https://img.shields.io/badge/vite--build--packages_★93-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="vite-build-packages" />
   </a>
-  <a href="https://github.com/iithales/linux-packager">
-    <img src="https://img.shields.io/badge/linux--packager-CE422B?style=for-the-badge&logo=rust&logoColor=white" alt="linux-packager" />
+  <a href="https://github.com/iithales/linship">
+    <img src="https://img.shields.io/badge/linship-CE422B?style=for-the-badge&logo=rust&logoColor=white" alt="linship" />
   </a>
   <a href="https://github.com/iithales/monoswitch">
     <img src="https://img.shields.io/badge/MonoSwitch-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MonoSwitch" />
@@ -78,7 +78,7 @@
 - **Nova Games** `Rust · Tauri · Vue · WebSocket` — 前后端完全解耦的多人联机桌面框架，基于版本化协议快照实现多客户端状态同步与断线重连。
 
 #### 🦀 Rust 工具链与硬件/桌面工程
-- **[linux-packager](https://github.com/iithales/linux-packager)** `Rust · WSL2 · Zig · musl` — 跨平台 Rust Linux `musl` 交叉编译与发布打包库，自动产出压缩包、SHA-256 校验与 JSON 清单。
+- **[linship](https://github.com/iithales/linship)** `Rust · WSL2 · Zig · musl` — 跨平台 Rust Linux `musl` 交叉编译与发布打包库，自动产出压缩包、SHA-256 校验与 JSON 清单。
 - **[monoswitch](https://github.com/iithales/monoswitch)** `Rust · Vue 3 · TypeScript · DDC/CI` — Chrome 扩展联动 Rust 本地服务，通过显示器 DDC/CI（VCP `0x60`）一键切换双主机信号源，并支持局域网键鼠共享。
 - **[node-vue3 (TCMT)](https://github.com/iithales/node-vue3)** `Electron · Vue 3 · TypeScript · SQLite3` — 跨平台桌面端工程模板，完整集成 Knex、自动更新、Jest 单元测试与 Cypress E2E 测试。
 

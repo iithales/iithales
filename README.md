@@ -39,7 +39,7 @@
 
 I'm **Thales (`iithales`)**, a full-stack and systems engineer focused on engineering depth and cross-domain execution. My work spans **Rust systems programming & high-throughput networking**, **TypeScript / Vue / React / Svelte frontend engineering**, **Tauri & Electron cross-platform desktop apps**, **on-device voice AI**, as well as **Linux desktop automation and Android system customization**.
 
-- 🔭 **Currently Building**: On-device AI & cross-platform voice apps ([EchoChat](https://github.com/iithales/echochat) / **Kids Voice AI**), Rust systems & hardware-level desktop tools ([linux-packager](https://github.com/iithales/linux-packager) / [MonoSwitch](https://github.com/iithales/monoswitch)), self-hosted & LAN real-time collaboration (**Linkora** / **HyperLAN**), plus frontend bundler architecture and Linux / Android tooling
+- 🔭 **Currently Building**: On-device AI & cross-platform voice apps ([EchoChat](https://github.com/iithales/echochat) / **Kids Voice AI**), Rust systems & hardware-level desktop tools ([linship](https://github.com/iithales/linship) / [MonoSwitch](https://github.com/iithales/monoswitch)), self-hosted & LAN real-time collaboration (**Linkora** / **HyperLAN**), plus frontend bundler architecture and Linux / Android tooling
 - 🌱 **Core Stack**: **Rust** · **TypeScript** · **Vue 3 / React / Svelte 5** · **Tauri / Electron** · **Python** · **Shell** · **C / C++**
 - 🚀 **Areas of Focus**: On-device real-time voice AI pipelines (VAD / streaming ASR / local LLM / GGML TTS scheduling), high-performance networking (reliable UDP / congestion control / gRPC / custom erasure coding / Noise protocol), multi-bundler frontend libraries (Vite / Rollup / Webpack), cross-platform `musl` compilation, DDC/CI hardware control, Linux automation, and Android KernelSU
 - 📫 **Reach Me**: [Telegram (@iithales)](https://t.me/iithales) · [elarion96@gmail.com](mailto:elarion96@gmail.com) · Blog (Under Construction 🚧)
@@ -53,8 +53,8 @@ I'm **Thales (`iithales`)**, a full-stack and systems engineer focused on engine
   <a href="https://github.com/iithales/vite-build-packages">
     <img src="https://img.shields.io/badge/vite--build--packages_★93-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="vite-build-packages" />
   </a>
-  <a href="https://github.com/iithales/linux-packager">
-    <img src="https://img.shields.io/badge/linux--packager-CE422B?style=for-the-badge&logo=rust&logoColor=white" alt="linux-packager" />
+  <a href="https://github.com/iithales/linship">
+    <img src="https://img.shields.io/badge/linship-CE422B?style=for-the-badge&logo=rust&logoColor=white" alt="linship" />
   </a>
   <a href="https://github.com/iithales/monoswitch">
     <img src="https://img.shields.io/badge/MonoSwitch-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MonoSwitch" />
@@ -78,7 +78,7 @@ I'm **Thales (`iithales`)**, a full-stack and systems engineer focused on engine
 - **Nova Games** `Rust · Tauri · Vue · WebSocket` — Fully decoupled multiplayer desktop framework featuring an independent Rust WebSocket server, versioned protocol snapshots, multi-client state sync, and reconnection handling.
 
 #### 🦀 Rust Tooling & Hardware / Desktop Engineering
-- **[linux-packager](https://github.com/iithales/linux-packager)** `Rust · WSL2 · Zig · musl` — Reusable Rust library for cross-compiling and packaging Linux `musl` releases from Windows, Linux, and macOS with archives, SHA-256 checksums, and JSON manifests.
+- **[linship](https://github.com/iithales/linship)** `Rust · WSL2 · Zig · musl` — Reusable Rust library for cross-compiling and packaging Linux `musl` releases from Windows, Linux, and macOS with archives, SHA-256 checksums, and JSON manifests.
 - **[monoswitch](https://github.com/iithales/monoswitch)** `Rust · Vue 3 · TypeScript · DDC/CI` — Chrome extension paired with a local Rust controller to switch dual-host monitor inputs via hardware DDC/CI (`VCP 0x60`), with live host telemetry and optional LAN keyboard/mouse sharing.
 - **[node-vue3 (TCMT)](https://github.com/iithales/node-vue3)** `Electron · Vue 3 · TypeScript · SQLite3` — Production-grade cross-platform desktop template featuring Knex, auto-updates, Jest unit tests, and Cypress E2E testing.
 
